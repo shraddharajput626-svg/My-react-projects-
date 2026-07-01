@@ -1,0 +1,16 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd '/home/shrddha\\.parihar@happiestminds\\.com/react-projects' && git status --short && echo '---' && git log --oneline -n 1 && echo '---' && git remote -v && echo '---' && git branch --show-current$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd '/home/shrddha\\.parihar@happiestminds\\.com/react-projects' && git push -u origin main$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd '/home/shrddha\\.parihar@happiestminds\\.com/react-projects' && git pull --rebase --allow-unrelated-histories origin main && git push -u origin main$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
