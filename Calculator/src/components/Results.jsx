@@ -1,8 +1,14 @@
 import { calculateInvestmentResults, formatter } from '../util/investment.jsx'
 
+
+
 export default function Results({ userInput }) {
     const results = calculateInvestmentResults(userInput);
+        if(results.length === 0) {
+        return <p className="center">No results to display</p>
+    }
     const initialInvestment = results[0].valueEndOfYear - results[0].interest - results[0].annualInvestment;
+
     console.log(results);
    
     return <table id="result">

@@ -25,8 +25,9 @@ function App() {
     <>
       <Header />
       <UserInput userInput={userInput} onChange={handleChange} />
-      {!isInputValid && <p className="center">Please enter a valid duration (1 year or more)</p>}
-      {isInputValid && <Results userInput={userInput} />}
+      {/* {!isInputValid && <p className="center">Please enter a valid duration (1 year or more)</p>}
+      {isInputValid && <Results userInput={userInput} />} */}
+       <Results userInput={userInput} />
     
     </>
   )
