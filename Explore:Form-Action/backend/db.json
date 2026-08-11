@@ -1,0 +1,32 @@
+{
+  "opinions": [
+    {
+      "id": 1786174065478,
+      "votes": 3,
+      "userName": "shraddharajput626@gmail.com",
+      "title": "shraddoop[[[",
+      "body": "i lvcoe it qwqidnq;wkfq"
+    },
+    {
+      "id": 1786173195118,
+      "votes": 0,
+      "userName": "shraddha ",
+      "title": "software developer",
+      "body": "i realy want to learn react."
+    },
+    {
+      "id": 1,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "Do yourself a favor and learn React!",
+      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
+      "votes": 0
+    },
+    {
+      "id": 2,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "React has more depth than you might first think!",
+      "body": "React is a great library to learn, but it's not just about the basics. Dive deeper!\nFor example with this course!",
+      "votes": 0
+    }
+  ]
+}
